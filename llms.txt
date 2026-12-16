@@ -1,21 +1,16 @@
 # Pars
 
-> Ankora Linux kurucusu. Türkiye merkezli sistem geliştiricisi.
+> Ankora Linux. Türkiye merkezli sistem geliştiricisi.
 > Odak alanları: DevSecOps, Multi-Agent Systems (MAS), orkestrasyon, işletim sistemleri ve Linux.
 
-## Hakkında
-Pars, çekirdekten yapay zekâ ajanlarına kadar uçtan uca sistemler kurar. Tekrar üretilebilir derleme hatları, en az yetki ilkesi, yerel öncelikli yapay zekâ araçları ve düşük kaynaklı donanımlarda akıcı çalışan işletim sistemleri üzerine çalışır.
-
-## Seçili Projeler
-- [Ankora Linux & Ayaz DE](https://github.com/Ankora-Linux/Ankora): Devuan tabanlı, SysVinit ile açılan Türkçe Linux dağıtımı ve Rust + Tauri tabanlı Ayaz masaüstü ortamı (v4.7.0 "Bora").
-- [Ankora AI Arch](https://github.com/Parsozkn/Ankora-Linux-Ai-Arch): Arch Linux tabanlı, tamamen çevrimdışı çalışan terminal yapay zekâ asistanı (`yardimci`) içeren dağıtım (v2.0 "Zümrüt").
+## Projeler
+- [Ankora Linux & Ayaz DE](https://github.com/Ankora-Linux/Ankora): Devuan 6 Excalibur tabanlı, SysVinit ile açılan Türkçe Linux dağıtımı ve Rust + Tauri 2.0 tabanlı Ayaz masaüstü ortamı (v5.0.7).
+- [Ankora AI Arch](https://github.com/Parsozkn/Ankora-Linux-Ai-Arch): Arch Linux tabanlı, çevrimdışı terminal asistanı (`yardimci`) içeren dağıtım (v2.0 "Zümrüt").
 - [Marj](https://github.com/Parsozkn/Marj): YouTube, YouTube Music ve Spotify bağlantılarından medya indiren masaüstü aracı.
-- [Dikte](https://github.com/Parsozkn/dikte): Wayland, macOS ve Windows için yerel öncelikli sesli dikte uygulaması (Python + PyQt6 + whisper.cpp).
-- [StreamPulse](https://github.com/Parsozkn/StreamPulse): Android TV ve mobil için Kotlin/Compose medya oynatıcı ve akış yakalayıcı.
-- [Wayhoe](https://github.com/Parsozkn/wayhoe): Smithay üzerinde Rust ile geliştirilen Wayland compositor deneyi.
+- [Ankora Terminal](https://github.com/Ankora-Linux/Ankora-Linux-Terminal): Ankora Linux'a özel terminal emülatörü.
 
 ## İletişim
 - Web: https://parsozkn.github.io/
-- E-posta: ankoralinux@proton.me
+- E-posta: linuxankora@gmail.com
 - GitHub: https://github.com/Parsozkn
 - Organizasyon: https://github.com/Ankora-Linux

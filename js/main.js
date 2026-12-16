@@ -87,17 +87,17 @@
 
   // [gecikme ms, ajan, ajan durumu, log satırı (parçalar)]
   var senaryo = [
-    [300,  "planner",  "run",  [["a","planner"],["","hedef: ankora-4.7 sürümü"]]],
+    [300,  "planner",  "run",  [["a","planner"],["","hedef: ankora-5.0.7 sürümü"]]],
     [900,  "planner",  "run",  [["a","planner"],["","6 görev çıkarıldı → "],["w","kuyruk"]]],
     [700,  "planner",  "ok",   [["a","planner"],["","bağımlılık grafiği hazır "],["g","✓"]]],
-    [500,  "builder",  "run",  [["a","builder"],["","debootstrap devuan · sysvinit"]]],
+    [500,  "builder",  "run",  [["a","builder"],["","debootstrap excalibur · sysvinit"]]],
     [1100, "builder",  "run",  [["a","builder"],["","ayaz-de derleniyor (cargo --release)"]]],
     [900,  "secscan",  "run",  [["a","sec-scan"],["","SBOM üretiliyor…"]]],
     [1000, "secscan",  "run",  [["a","sec-scan"],["","1 284 paket · "],["g","0 kritik"],["",", "],["y","2 orta CVE"]]],
     [800,  "builder",  "run",  [["a","builder"],["","istek: "],["w","curl … | sh"]]],
     [600,  "policy",   "deny", [["a","policy"],["r","✕ reddedildi"],["",": beyaz liste dışı komut"]]],
     [800,  "secscan",  "ok",   [["a","sec-scan"],["","yamalar uygulandı "],["g","✓"]]],
-    [700,  "builder",  "ok",   [["a","builder"],["","ankora-4.7.0-amd64.iso "],["g","✓"]]],
+    [700,  "builder",  "ok",   [["a","builder"],["","ankora-5.0.7.0-amd64.iso "],["g","✓"]]],
     [600,  "policy",   "run",  [["a","policy"],["","yayın onayı bekleniyor → "],["w","insan"]]],
     [1100, "policy",   "ok",   [["a","policy"],["","onaylandı: pars "],["g","✓"]]],
     [600,  "reviewer", "run",  [["a","reviewer"],["","sha256 + gpg imza doğrulanıyor"]]],

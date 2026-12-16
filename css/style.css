@@ -13,26 +13,26 @@
 @font-face { font-family: "Instrument Serif"; src: url("../assets/fonts/instrument-serif-latin-400-normal.woff2") format("woff2"); font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Instrument Serif"; src: url("../assets/fonts/instrument-serif-latin-ext-400-normal.woff2") format("woff2"); font-style: normal; font-display: swap; unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 
-/* ---------- Tokenlar ---------- */
+/* ---------- Tokenlar (Siyah-Beyaz Monokrom) ---------- */
 :root {
-  --paper:   hsl(42 20% 93.5%);
-  --paper-2: hsl(40 16% 89%);
-  --card:    hsl(42 30% 97%);
-  --ink:     hsl(40 6% 8%);
-  --ink-2:   hsl(38 4% 33%);
-  --ink-3:   hsl(38 4% 50%);
-  --line:    hsl(38 12% 80%);
-  --line-2:  hsl(38 10% 72%);
-  --accent:  hsl(13 76% 46%);
-  --accent-ink: hsl(42 30% 97%);
-  --ok:      hsl(145 45% 36%);
-  --warn:    hsl(36 90% 46%);
+  --paper:   #ffffff;
+  --paper-2: #f4f4f4;
+  --card:    #fafafa;
+  --ink:     #0a0a0a;
+  --ink-2:   #454545;
+  --ink-3:   #737373;
+  --line:    #e5e5e5;
+  --line-2:  #cccccc;
+  --accent:  #0a0a0a;
+  --accent-ink: #ffffff;
+  --ok:      #16a34a;
+  --warn:    #d97706;
 
-  --term-bg: hsl(40 6% 9%);
-  --term-bg-2: hsl(40 5% 13%);
-  --term-ink: hsl(40 12% 86%);
-  --term-dim: hsl(38 5% 52%);
-  --term-line: hsl(40 5% 20%);
+  --term-bg: #0a0a0a;
+  --term-bg-2: #121212;
+  --term-ink: #ededed;
+  --term-dim: #7a7a7a;
+  --term-line: #242424;
 
   --sans:  "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono:  "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -44,26 +44,26 @@
   --r-sm: 8px;
   --ease: cubic-bezier(.2, .7, .1, 1);
 
-  --shadow: 0 1px 0 hsl(40 20% 100% / .7) inset, 0 1px 2px hsl(40 20% 10% / .06), 0 12px 32px -12px hsl(40 30% 10% / .18);
-  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 12px 32px -12px rgba(0, 0, 0, .14);
+  --grain: none;
   color-scheme: light;
 }
 
 :root[data-theme="dark"] {
-  --paper:   hsl(40 5% 6%);
-  --paper-2: hsl(40 4% 9%);
-  --card:    hsl(40 4% 9.5%);
-  --ink:     hsl(40 14% 91%);
-  --ink-2:   hsl(38 6% 66%);
-  --ink-3:   hsl(38 4% 48%);
-  --line:    hsl(40 4% 17%);
-  --line-2:  hsl(40 4% 24%);
-  --accent:  hsl(14 90% 58%);
-  --accent-ink: hsl(40 5% 6%);
-  --term-bg: hsl(40 5% 4%);
-  --term-bg-2: hsl(40 4% 8%);
-  --term-line: hsl(40 4% 15%);
-  --shadow: 0 1px 0 hsl(40 20% 100% / .04) inset, 0 20px 40px -20px hsl(0 0% 0% / .7);
+  --paper:   #080808;
+  --paper-2: #121212;
+  --card:    #0f0f0f;
+  --ink:     #f5f5f5;
+  --ink-2:   #a3a3a3;
+  --ink-3:   #737373;
+  --line:    #222222;
+  --line-2:  #333333;
+  --accent:  #ffffff;
+  --accent-ink: #080808;
+  --term-bg: #050505;
+  --term-bg-2: #0d0d0d;
+  --term-line: #1f1f1f;
+  --shadow: 0 1px 0 rgba(255, 255, 255, .04) inset, 0 20px 40px -20px rgba(0, 0, 0, .85);
   color-scheme: dark;
 }
 
