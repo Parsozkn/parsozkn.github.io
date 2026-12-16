@@ -16,6 +16,6 @@ Pars, çekirdekten yapay zekâ ajanlarına kadar uçtan uca sistemler kurar. Tek
 
 ## İletişim
 - Web: https://parsozkn.github.io/
-- E-posta: ankoralinux@proton.me
+- E-posta: linuxankora@gmail.com
 - GitHub: https://github.com/Parsozkn
 - Organizasyon: https://github.com/Ankora-Linux

@@ -1,7 +1,7 @@
 /* Pars v3 — bağımlılıksız, harici istek yapmayan JS. */
 (function () {
   "use strict";
-  var EPOSTA = "ankoralinux@proton.me";
+  var EPOSTA = "linuxankora@gmail.com";
   var root = document.documentElement;
   var $ = function (s) { return document.querySelector(s); };
   var $$ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
