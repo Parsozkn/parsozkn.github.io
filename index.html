@@ -111,14 +111,13 @@
 <!-- ============ HERO ============ -->
 <section class="hero wrap" id="top">
   <div class="hero-copy">
-    <p class="eyebrow mono">Ankora Linux kurucusu &nbsp;/&nbsp; Türkiye</p>
-    <h1>Çekirdekten <em>ajana</em> kadar, sistem kuruyorum.</h1>
+    <p class="eyebrow mono">Ankora Linux &nbsp;/&nbsp; Türkiye</p>
+    <h1>Linux, DevSecOps ve <em>çok ajanlı</em> sistemler.</h1>
     <p class="lede">
-      Ben Pars. İşletim sistemleri, Linux dağıtımları ve güvenli teslimat hatları üzerinde çalışıyorum;
-      son dönemde birbirine iş devreden, denetlenebilir <strong>çok ajanlı sistemler</strong> tasarlıyorum.
+      Ben Pars. İşletim sistemleri, güvenli teslimat hatları ve birbirine iş devreden çok ajanlı (MAS) orkestrasyonlar üzerine çalışıyorum.
     </p>
     <div class="cta">
-      <a class="btn btn-solid" href="#isler">İşleri gör <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-solid" href="#isler">Projeler <span aria-hidden="true">↓</span></a>
       <a class="btn btn-line" href="mailto:ankoralinux@proton.me">ankoralinux@proton.me</a>
     </div>
     <ul class="hero-tags mono" aria-label="Uzmanlık alanları">
@@ -128,7 +127,7 @@
 
   <figure class="orch" aria-label="Çok ajanlı orkestrasyon simülasyonu">
     <div class="orch-head mono">
-      <span class="orch-title">orkestra <span class="dim">run</span> release/ankora-4.7</span>
+      <span class="orch-title">orkestra <span class="dim">run</span> release/ankora-5.0.7</span>
       <span class="orch-state" id="orchState">hazırlanıyor</span>
     </div>
     <ol class="agents mono" id="agents">
@@ -160,7 +159,7 @@
       <dl class="facts">
         <div><dt>Rol</dt><dd>Kurucu, Ankora Linux</dd></div>
         <div><dt>Konum</dt><dd>Türkiye</dd></div>
-        <div><dt>Şu an</dt><dd>Ankora 4.7 “Bora” &amp; Ayaz DE</dd></div>
+        <div><dt>Şu an</dt><dd>Ankora 5.0.7 &amp; Ayaz DE</dd></div>
         <div><dt>Araçlar</dt><dd>Rust, Python, Bash, Kotlin, JS</dd></div>
       </dl>
     </aside>
@@ -234,20 +233,18 @@
     <div class="feature-body">
      <div class="fb-a">
       <div class="proj-meta mono">
-        <span>İşletim sistemi</span><span>v4.7.0 “Bora”</span><span>GPL-3.0</span>
+        <span>İşletim sistemi</span><span>v5.0.7</span><span>GPL-3.0</span>
       </div>
       <h3 class="proj-title">
         <img class="proj-logo" src="assets/shots/ankora-logo.webp" alt="" width="40" height="40">
         Ankora Linux &amp; Ayaz DE
       </h3>
       <p>
-        Devuan tabanlı, SysVinit ile açılan Türkçe bir dağıtım. Masaüstü ortamı <strong>Ayaz DE</strong> tamamen
-        Rust + WebKitGTK (Tauri) ile yazıldı: panel, pencereler, dosya yöneticisi, yazılım mağazası ve ayarlar tek bir
-        yerel webview kabuğunda. Kapatılan pencereler DOM’dan çıkarılıp belleği geri veriyor.
+        Devuan 6 Excalibur tabanlı, SysVinit ile açılan Türkçe bir dağıtım. Masaüstü ortamı <strong>Ayaz DE</strong> Rust + WebKitGTK 4.1 (Tauri 2.0) ile yazıldı: panel, pencereler, dosya yöneticisi, yazılım mağazası ve ayarlar tek bir yerel kabukta çalışıyor.
       </p>
       <ul class="stats">
         <li><b>~750<small>MB</small></b><span>boşta RAM</span></li>
-        <li><b>378</b><span>doğrulanmış paket</span></li>
+        <li><b>561</b><span>mağaza paketi</span></li>
         <li><b>24</b><span>sistem teması</span></li>
         <li><b>4</b><span>masaüstü yüzü</span></li>
       </ul>
@@ -317,46 +314,10 @@
     </div>
   </article>
 
-  <!-- Dikte -->
-  <article class="case reveal">
-    <div class="case-body">
-      <div class="proj-meta mono"><span>Masaüstü uygulaması</span><span>Python + PyQt6</span><span>Wayland / macOS / Windows</span></div>
-      <h3 class="proj-title">Dikte</h3>
-      <p>
-        <kbd>Ctrl</kbd>+<kbd>Space</kbd>’e bas, konuş, tekrar bas. Ses varsayılan olarak cihazda yazıya dökülür,
-        bir model “ııı”ları ve yarım cümleleri temizler, sonuç aktif pencereye yapıştırılır.
-        KDE Plasma 6 / Wayland için yazıldı; standart kütüphane ve PyQt6 dışında bağımlılık yok.
-      </p>
-      <ul class="chips mono"><li>whisper.cpp</li><li>yerel öncelikli</li><li>PipeWire</li><li>ydotool</li></ul>
-      <div class="proj-links">
-        <a class="link-arrow" href="https://github.com/Parsozkn/dikte" target="_blank" rel="noopener noreferrer">Kaynak kod</a>
-      </div>
-    </div>
-    <div class="case-media shot shot-dark">
-      <img src="assets/shots/dikte.webp" alt="Dikte ana ekranı: Ready to speak, mikrofon düğmesi" width="900" height="813" loading="lazy">
-    </div>
-  </article>
-
   <!-- Diğer -->
   <div class="more">
     <h3 class="more-title mono">Diğer depolar</h3>
     <ul class="more-list">
-      <li class="reveal">
-        <a href="https://github.com/Parsozkn/StreamPulse" target="_blank" rel="noopener noreferrer">
-          <span class="m-name">StreamPulse</span>
-          <span class="m-desc">Android TV / mobil medya oynatıcı ve web akış yakalayıcı. HLS, DASH, MP4; sanal fare ile kumanda desteği.</span>
-          <span class="m-stack mono">Kotlin · Compose · Media3</span>
-          <span class="m-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
-      <li class="reveal">
-        <a href="https://github.com/Parsozkn/wayhoe" target="_blank" rel="noopener noreferrer">
-          <span class="m-name">Wayhoe</span>
-          <span class="m-desc">Smithay üzerinde Wayland compositor deneyi: GLSL cam paneller, dock, Mission Control, PAM kilit ekranı.</span>
-          <span class="m-stack mono">Rust · Smithay · DRM/KMS</span>
-          <span class="m-arrow" aria-hidden="true">↗</span>
-        </a>
-      </li>
       <li class="reveal">
         <a href="https://github.com/Ankora-Linux/Ankora-Linux-Terminal" target="_blank" rel="noopener noreferrer">
           <span class="m-name">Ankora Terminal</span>
