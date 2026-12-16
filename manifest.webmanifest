@@ -1,11 +1,11 @@
 {
   "name": "Pars",
   "short_name": "Pars",
-  "description": "Linux • DevSecOps • Arduino • ESP32 • Web Siteleri",
+  "description": "DevSecOps • Multi-Agent Systems • Orkestrasyon • Linux",
   "display": "standalone",
   "lang": "tr",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#f2f0eb",
+  "theme_color": "#f2f0eb",
   "icons": [
     {
       "src": "assets/pp-512.jpg",
