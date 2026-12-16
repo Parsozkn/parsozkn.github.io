@@ -3,213 +3,377 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pars — Linux • DevSecOps • Arduino • ESP32 • Web</title>
-<meta name="description" content="Pars: Linux, DevSecOps, Arduino, ESP32 ve Web Siteleri ile uğraşıyor. Denemeler, notlar ve iletişim.">
-<meta name="theme-color" content="#000000">
+<title>Pars — DevSecOps, Multi-Agent Sistemler, Linux</title>
+<meta name="description" content="Pars: Ankora Linux kurucusu. DevSecOps, çok ajanlı sistemler (MAS), orkestrasyon, işletim sistemleri ve Linux üzerine çalışıyor.">
+<meta name="theme-color" content="#f2f0eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none'">
-<meta property="og:title" content="Pars">
-<meta property="og:description" content="Linux • DevSecOps • Arduino • ESP32 • Web Siteleri">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'none'">
+<meta property="og:title" content="Pars — DevSecOps, MAS, Linux">
+<meta property="og:description" content="Çekirdekten ajana kadar sistem kuruyorum. Ankora Linux kurucusu.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="assets/pp-512.jpg">
+<meta property="og:url" content="https://parsozkn.github.io/">
+<meta property="og:image" content="https://parsozkn.github.io/assets/pp-512.jpg">
+<link rel="canonical" href="https://parsozkn.github.io/">
 <link rel="icon" href="assets/pp-96.webp" type="image/webp">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
 </head>
 <body>
 <a class="skip" href="#icerik">İçeriğe atla</a>
-<div class="imlec" id="imlec" aria-hidden="true"></div>
-<div class="imlec-halka" id="imlecHalka" aria-hidden="true"></div>
-<div class="arka" aria-hidden="true"><span class="izgara"></span><span class="isik"></span></div>
-<div class="ilerleme" id="ilerleme" aria-hidden="true"></div>
 
-<header class="nav" id="nav">
-  <div class="nav-ic">
-    <a class="logo" href="#top" aria-label="Ana sayfa">P<span>.</span></a>
-    <nav class="links" id="navLinks" aria-label="Ana menü">
-      <a href="#alanlar">Alanlar</a>
+<header class="bar" id="bar">
+  <div class="bar-in wrap">
+    <a class="brand" href="#top" aria-label="Pars — ana sayfa">
+      <span class="brand-mark" aria-hidden="true">P</span>
+      <span class="brand-name">pars<span class="mut">@ankora</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Ana menü">
+      <a href="#hakkimda">Hakkımda</a>
+      <a href="#odak">Odak</a>
       <a href="#isler">İşler</a>
-      <a href="#yolculuk">Yolculuk</a>
-      <a href="#github">GitHub</a>
+      <a href="#yontem">Yöntem</a>
       <a href="#iletisim">İletişim</a>
     </nav>
-    <div class="nav-end">
-      <button class="komut-ac" id="komutAc" type="button" aria-label="Hızlı menüyü aç (Ctrl+K)">⌘K</button>
-      <button class="theme" id="themeBtn" type="button" aria-label="Tema değiştir" aria-pressed="false">◐</button>
-      <a class="btn kucuk" href="https://github.com/Parsozkn/" target="_blank" rel="noopener noreferrer">GitHub</a>
-      <button class="burger" id="burger" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span><span></span></button>
+    <div class="bar-end">
+      <span class="clock mono" aria-label="İstanbul saati"><span id="saat">--:--</span> IST</span>
+      <button class="icon-btn" id="temaBtn" type="button" aria-label="Temayı değiştir">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span>
+      </button>
     </div>
   </div>
 </header>
 
 <main id="icerik">
-<!-- HERO -->
-<section class="hero" id="top">
-  <p class="dev-yazi" aria-hidden="true">PARS</p>
-  <div class="hero-ic">
-    <div class="hero-metin">
-      <p class="merhaba"><span class="nokta" aria-hidden="true"></span> <span id="selam">merhaba</span> • <span id="saat">--:--</span></p>
-      <h1>Pars</h1>
-      <p class="rol">Linux • DevSecOps • Arduino • ESP32 • Web Siteleri</p>
-      <div class="butonlar">
-        <a class="btn birincil manyetik" href="https://github.com/Parsozkn/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a class="btn hayalet manyetik" href="mailto:ankoralinux@proton.me">E-posta yaz</a>
-        <button class="btn hayalet manyetik" id="epostaKopyala" type="button">Adresi kopyala</button>
-      </div>
-      <div class="hero-meta">
-        <span>Sistem &amp; Donanım</span><i>•</i><span>⌘K hızlı menü</span>
-      </div>
+
+<!-- ============ HERO ============ -->
+<section class="hero wrap" id="top">
+  <div class="hero-copy">
+    <p class="eyebrow mono">Ankora Linux kurucusu &nbsp;/&nbsp; Türkiye</p>
+    <h1>Çekirdekten <em>ajana</em> kadar, sistem kuruyorum.</h1>
+    <p class="lede">
+      Ben Pars. İşletim sistemleri, Linux dağıtımları ve güvenli teslimat hatları üzerinde çalışıyorum;
+      son dönemde birbirine iş devreden, denetlenebilir <strong>çok ajanlı sistemler</strong> tasarlıyorum.
+    </p>
+    <div class="cta">
+      <a class="btn btn-solid" href="#isler">İşleri gör <span aria-hidden="true">↓</span></a>
+      <a class="btn btn-line" href="mailto:ankoralinux@proton.me">ankoralinux@proton.me</a>
     </div>
-    <div class="pp-kutu">
-      <picture class="pp"><source srcset="assets/pp-512.webp" type="image/webp"><img src="assets/pp-512.jpg" alt="Pars" width="512" height="512" loading="eager" fetchpriority="high"></picture>
-      <span class="halka" aria-hidden="true"></span>
-    </div>
-    <a class="kaydir" href="#alanlar" aria-label="Aşağı kaydır"><span></span></a>
+    <ul class="hero-tags mono" aria-label="Uzmanlık alanları">
+      <li>DevSecOps</li><li>Multi-Agent Systems</li><li>Orkestrasyon</li><li>İşletim Sistemleri</li><li>Linux</li>
+    </ul>
   </div>
-  <div class="serit" aria-hidden="true">
-    <div class="serit-ic">
-      <span>Linux</span><i>—</i><span>DevSecOps</span><i>—</i><span>Arduino</span><i>—</i><span>ESP32</span><i>—</i><span>Web Siteleri</span><i>—</i><span>Ankora Linux</span><i>—</i>
-      <span>Linux</span><i>—</i><span>DevSecOps</span><i>—</i><span>Arduino</span><i>—</i><span>ESP32</span><i>—</i><span>Web Siteleri</span><i>—</i><span>Ankora Linux</span><i>—</i>
+
+  <figure class="orch" aria-label="Çok ajanlı orkestrasyon simülasyonu">
+    <div class="orch-head mono">
+      <span class="orch-title">orkestra <span class="dim">run</span> release/ankora-4.7</span>
+      <span class="orch-state" id="orchState">hazırlanıyor</span>
+    </div>
+    <ol class="agents mono" id="agents">
+      <li data-agent="planner"><span class="sq"></span><b>planner</b><span class="role">işi böler, kuyruğa yazar</span><i>bekliyor</i></li>
+      <li data-agent="builder"><span class="sq"></span><b>builder</b><span class="role">debootstrap → ISO</span><i>bekliyor</i></li>
+      <li data-agent="secscan"><span class="sq"></span><b>sec-scan</b><span class="role">SBOM + CVE taraması</span><i>bekliyor</i></li>
+      <li data-agent="policy"><span class="sq"></span><b>policy</b><span class="role">beyaz liste, insan onayı</span><i>bekliyor</i></li>
+      <li data-agent="reviewer"><span class="sq"></span><b>reviewer</b><span class="role">imza ve diff denetimi</span><i>bekliyor</i></li>
+    </ol>
+    <div class="log mono" id="log" aria-live="off"></div>
+    <figcaption class="orch-foot mono">
+      <span>5 ajan</span><span>·</span><span>tek orkestratör</span><span>·</span><span>her adım loglanır</span>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ============ HAKKIMDA ============ -->
+<section class="section wrap" id="hakkimda">
+  <header class="sec-head">
+    <p class="sec-no mono">01</p>
+    <h2>Hakkımda</h2>
+  </header>
+  <div class="about">
+    <aside class="about-card reveal">
+      <picture class="portrait">
+        <source srcset="assets/pp-512.webp" type="image/webp">
+        <img src="assets/pp-512.jpg" alt="Pars" width="512" height="512" loading="lazy">
+      </picture>
+      <dl class="facts">
+        <div><dt>Rol</dt><dd>Kurucu, Ankora Linux</dd></div>
+        <div><dt>Konum</dt><dd>Türkiye</dd></div>
+        <div><dt>Şu an</dt><dd>Ankora 4.7 “Bora” &amp; Ayaz DE</dd></div>
+        <div><dt>Araçlar</dt><dd>Rust, Python, Bash, Kotlin, JS</dd></div>
+      </dl>
+    </aside>
+    <div class="about-text reveal">
+      <p class="big">
+        Bir sistemin nasıl açıldığını, nasıl güncellendiğini ve kimin neye dokunabildiğini bilmek isterim.
+        Masaüstü ortamından ISO hattına, paket mağazasından yapay zekâ asistanına kadar
+        <em>her katmanı kendim kurmayı</em> seviyorum.
+      </p>
+      <p>
+        Bu merak beni <strong>Ankora Linux</strong>’a götürdü: Devuan tabanlı, SysVinit ile açılan, eski donanımda
+        rahat çalışan ve okullardaki etkileşimli tahtaları destekleyen bir dağıtım. Üzerindeki
+        <strong>Ayaz DE</strong> masaüstünü Rust + Tauri ile sıfırdan yazdım; ISO’lar GitHub Actions üzerinde
+        tekrar üretilebilir şekilde derleniyor, kurulu sistemler ise imzalı paketlerle içeriden güncelleniyor.
+      </p>
+      <p>
+        Güvenliği sonradan eklenen bir kontrol listesi olarak değil, hattın kendisi olarak görüyorum:
+        SBOM, imza doğrulama, en az yetki ve tekrarlanabilir build. Aynı yaklaşımı yapay zekâya da uyguluyorum.
+        Ajanlarım beyaz liste ile sınırlı, tehlikeli komutlar insan onayına düşüyor ve her karar loglanıyor.
+      </p>
     </div>
   </div>
 </section>
 
-<!-- ALANLAR -->
-<section class="bolum" id="alanlar">
-  <p class="kicker">01 — Alanlar</p>
-  <h2>Nelerle uğraşıyorum</h2>
-  <div class="bento">
-    <article class="kart tik" data-proje="linux" tabindex="0" role="button" aria-label="Linux detayını aç"><p class="no">01</p><h3>🐧 Linux</h3><p>Kurulum • Özelleştirme • Dağıtım denemeleri</p><span class="ac">Detay →</span></article>
-    <article class="kart tik" data-proje="guvenlik" tabindex="0" role="button" aria-label="DevSecOps detayını aç"><p class="no">02</p><h3>🛡️ DevSecOps</h3><p>Sertleştirme • Güvenli pipeline</p><span class="ac">Detay →</span></article>
-    <article class="kart tik" data-proje="arduino" tabindex="0" role="button" aria-label="Arduino detayını aç"><p class="no">03</p><h3>🔌 Arduino</h3><p>Devreler • Sensörler • Otomasyon</p><span class="ac">Detay →</span></article>
-    <article class="kart tik" data-proje="esp32" tabindex="0" role="button" aria-label="ESP32 detayını aç"><p class="no">04</p><h3>📡 ESP32</h3><p>Kablosuz • Sensör düğümleri</p><span class="ac">Detay →</span></article>
-    <article class="kart tik" data-proje="web" tabindex="0" role="button" aria-label="Web detayını aç"><p class="no">05</p><h3>🌐 Web Siteleri</h3><p>Hızlı • Sade • Modern arayüzler</p><span class="ac">Detay →</span></article>
-  </div>
-</section>
-
-<!-- İŞLER -->
-<section class="bolum" id="isler">
-  <p class="kicker">02 — İşler</p>
-  <h2>Seçili işler</h2>
-  <div class="filtreler" role="group" aria-label="İşleri filtrele">
-    <button type="button" data-filtre="all" aria-pressed="true">Tümü</button>
-    <button type="button" data-filtre="sistem" aria-pressed="false">Sistem</button>
-    <button type="button" data-filtre="donanim" aria-pressed="false">Donanım</button>
-    <button type="button" data-filtre="web" aria-pressed="false">Web</button>
-  </div>
-  <article class="amiral tik" data-proje="ankora" data-kat="sistem" tabindex="0" role="button" aria-label="Ankora Linux detayını aç">
-    <div>
-      <p class="etiket">★ Öne çıkan</p>
-      <h3>Ankora Linux</h3>
-      <p>Debian tabanlı dağıtım çalışması.</p>
-      <p class="devam">Detay →</p>
-    </div>
-    <p class="kod" aria-hidden="true">v2.0<br>test aşamasında</p>
-  </article>
-  <div class="proje-kartlari" id="projeKartlari">
-    <article class="satir tik" data-proje="arduino" data-kat="donanim" tabindex="0" role="button" aria-label="Arduino detayını aç"><span class="s-no">01</span><h3>Arduino</h3><p>Devre denemeleri</p><span class="ok">→</span></article>
-    <article class="satir tik" data-proje="esp32" data-kat="donanim" tabindex="0" role="button" aria-label="ESP32 detayını aç"><span class="s-no">02</span><h3>ESP32</h3><p>Sensör düğümleri</p><span class="ok">→</span></article>
-    <article class="satir tik" data-proje="rom" data-kat="sistem" tabindex="0" role="button" aria-label="Android detayını aç"><span class="s-no">03</span><h3>Custom ROM</h3><p>Kurulum • Recovery</p><span class="ok">→</span></article>
-    <article class="satir tik" data-proje="web" data-kat="web" tabindex="0" role="button" aria-label="Web detayını aç"><span class="s-no">04</span><h3>Web</h3><p>Bu site dahil</p><span class="ok">→</span></article>
-    <article class="satir tik" data-proje="donanim" data-kat="donanim" tabindex="0" role="button" aria-label="Donanım detayını aç"><span class="s-no">05</span><h3>Eski Donanım</h3><p>Canlandırma</p><span class="ok">→</span></article>
-    <article class="satir tik" data-proje="guvenlik" data-kat="sistem" tabindex="0" role="button" aria-label="DevSecOps detayını aç"><span class="s-no">06</span><h3>DevSecOps</h3><p>Sertleştirme notları</p><span class="ok">→</span></article>
-  </div>
-</section>
-
-<!-- YOLCULUK -->
-<section class="bolum" id="yolculuk">
-  <p class="kicker">03 — Yolculuk</p>
-  <h2>Kısa geçmiş</h2>
-  <ol class="zaman">
-    <li><strong>2026</strong><span>Ankora Linux denemesi • ESP32 ve Arduino ile daha fazla vakit • Custom ROM işleri</span></li>
-    <li><strong>2025</strong><span>Linux özelleştirme • Android kurcalama • Web'e giriş denemeleri</span></li>
-    <li><strong>Sonrası</strong><span>Sıradaki deneme için boşluk bıraktım.</span></li>
+<!-- ============ ODAK ============ -->
+<section class="section wrap" id="odak">
+  <header class="sec-head">
+    <p class="sec-no mono">02</p>
+    <h2>Odak alanları</h2>
+  </header>
+  <ol class="focus">
+    <li class="focus-row reveal">
+      <span class="focus-no mono">/01</span>
+      <h3>DevSecOps</h3>
+      <p>Güvenliği teslimat hattının içine gömmek. Kaynaktan ISO’ya kadar her adımın izlenebilir, imzalı ve tekrar üretilebilir olması.</p>
+      <ul class="chips mono"><li>CI/CD</li><li>SBOM</li><li>CVE tarama</li><li>imzalama</li><li>sertleştirme</li></ul>
+    </li>
+    <li class="focus-row reveal">
+      <span class="focus-no mono">/02</span>
+      <h3>Multi-Agent Systems</h3>
+      <p>Görevi planlayan, uygulayan, denetleyen ve onaylayan ayrı ajanlar. Tek bir “her şeyi yapan” model yerine rolleri ve yetkileri ayrılmış bir ekip.</p>
+      <ul class="chips mono"><li>rol ayrımı</li><li>araç çağırma</li><li>yerel LLM</li><li>Ollama</li><li>insan onayı</li></ul>
+    </li>
+    <li class="focus-row reveal">
+      <span class="focus-no mono">/03</span>
+      <h3>Orkestrasyon</h3>
+      <p>Ajanların, konteynerlerin ve build işlerinin doğru sırada, doğru yetkiyle çalışması. Kuyruklar, bağımlılık grafikleri, yeniden denenebilir adımlar.</p>
+      <ul class="chips mono"><li>iş akışları</li><li>Docker</li><li>GitHub Actions</li><li>kuyruklar</li><li>gözlemlenebilirlik</li></ul>
+    </li>
+    <li class="focus-row reveal">
+      <span class="focus-no mono">/04</span>
+      <h3>İşletim Sistemleri &amp; Linux</h3>
+      <p>Açılış süreci, init sistemleri, bellek yönetimi, paketleme ve masaüstü. Dağıtım derlemekten Wayland compositor kurcalamaya kadar.</p>
+      <ul class="chips mono"><li>Devuan</li><li>Arch</li><li>SysVinit</li><li>ZRAM</li><li>Wayland</li><li>debootstrap</li></ul>
+    </li>
   </ol>
 </section>
 
-<!-- TERMİNAL -->
-<section class="bolum" id="terminal">
-  <p class="kicker">04 — Terminal</p>
-  <h2>Hızlı sor</h2>
-  <p class="soluk">Zararsız tanıtım kutusu: sadece listedeki kelimeleri yanıtlar. <code>yardim</code> yaz.</p>
-  <div class="terminal" role="region" aria-label="Tanıtım terminali">
-    <div class="term-ust"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><p>pars@site:~</p></div>
-    <div class="term-govde" id="termGovde" aria-live="polite"></div>
-    <form class="term-giris" id="termForm" autocomplete="off">
-      <label class="sr" for="termInput">Komut yazın</label>
-      <span aria-hidden="true">pars@site:~$</span>
-      <input id="termInput" name="komut" type="text" maxlength="60" placeholder="yardim" spellcheck="false" autocomplete="off">
-    </form>
+<!-- ============ İŞLER ============ -->
+<section class="section wrap" id="isler">
+  <header class="sec-head">
+    <p class="sec-no mono">03</p>
+    <h2>Seçili işler</h2>
+  </header>
+
+  <!-- Öne çıkan: Ankora -->
+  <article class="feature reveal">
+    <div class="feature-media">
+      <img src="assets/shots/ankora-desktop.webp" alt="Ankora Linux masaüstü ve karşılayıcı penceresi" width="1376" height="768" loading="lazy">
+    </div>
+    <div class="feature-body">
+     <div class="fb-a">
+      <div class="proj-meta mono">
+        <span>İşletim sistemi</span><span>v4.7.0 “Bora”</span><span>GPL-3.0</span>
+      </div>
+      <h3 class="proj-title">
+        <img class="proj-logo" src="assets/shots/ankora-logo.webp" alt="" width="40" height="40">
+        Ankora Linux &amp; Ayaz DE
+      </h3>
+      <p>
+        Devuan tabanlı, SysVinit ile açılan Türkçe bir dağıtım. Masaüstü ortamı <strong>Ayaz DE</strong> tamamen
+        Rust + WebKitGTK (Tauri) ile yazıldı: panel, pencereler, dosya yöneticisi, yazılım mağazası ve ayarlar tek bir
+        yerel webview kabuğunda. Kapatılan pencereler DOM’dan çıkarılıp belleği geri veriyor.
+      </p>
+      <ul class="stats">
+        <li><b>~750<small>MB</small></b><span>boşta RAM</span></li>
+        <li><b>378</b><span>doğrulanmış paket</span></li>
+        <li><b>24</b><span>sistem teması</span></li>
+        <li><b>4</b><span>masaüstü yüzü</span></li>
+      </ul>
+      <ul class="points">
+        <li>Beyaz liste denetimli <strong>yapay zekâ sistem ajanı</strong>: yerel Ollama veya bulut sağlayıcı.</li>
+        <li>ISO’lar CI üzerinde derlenir; kurulu sistemler imzalı <code>.deb</code> ile içeriden güncellenir.</li>
+        <li>4 GB altı bellekte otomatik <strong>ZRAM</strong> (zstd/lz4), Fatih Kalem ve ETA tahta desteği.</li>
+      </ul>
+      <div class="proj-links">
+        <a class="link-arrow" href="https://github.com/Ankora-Linux/Ankora" target="_blank" rel="noopener noreferrer">Kaynak kod</a>
+        <a class="link-arrow" href="https://ankora-linux.github.io/" target="_blank" rel="noopener noreferrer">Web sitesi</a>
+        <a class="link-arrow" href="https://github.com/Ankora-Linux/Ankora/releases" target="_blank" rel="noopener noreferrer">Sürümler</a>
+      </div>
+     </div>
+    </div>
+  </article>
+
+  <!-- Ankora AI Arch -->
+  <article class="case reveal">
+    <div class="case-body">
+      <div class="proj-meta mono"><span>İşletim sistemi</span><span>Arch tabanlı</span><span>v2.0 “Zümrüt”</span></div>
+      <h3 class="proj-title">Ankora AI Arch</h3>
+      <p>
+        Rolling release Arch tabanı üzerine Ankora’nın çekirdek ayarları ve <strong>tamamen çevrimdışı</strong> bir terminal asistanı.
+        Bulut yok, API anahtarı yok: komut yardımı, paket yönetimi ve hata ayıklama yerel bellekte çalışıyor.
+        Telemetri ve gereksiz arka plan servisleri temizlendi; ZRAM + swap ile OOM kilitlenmeleri önleniyor.
+      </p>
+      <ul class="chips mono"><li>Arch Linux</li><li>AUR</li><li>yerel LLM</li><li>XFCE / KDE</li></ul>
+      <div class="proj-links">
+        <a class="link-arrow" href="https://github.com/Parsozkn/Ankora-Linux-Ai-Arch" target="_blank" rel="noopener noreferrer">Kaynak kod</a>
+      </div>
+    </div>
+    <div class="case-media term-media mono" aria-label="yardimci komutu örnek çıktısı">
+      <div class="term-bar"><span></span><span></span><span></span><em>pars@ankora-arch: ~</em></div>
+      <pre><span class="p">$</span> yardimci "wifi kartım görünmüyor"
+<span class="d">› yerel model · çevrimdışı · 0 ağ isteği</span>
+
+1. Kartı tanımla
+   <span class="c">lspci -k | grep -A3 -i network</span>
+2. Sürücü yüklü mü?
+   <span class="c">sudo pacman -S linux-firmware</span>
+3. Servisi başlat
+   <span class="c">sudo systemctl enable --now NetworkManager</span>
+
+<span class="d">› hiçbir komut onaysız çalıştırılmaz.</span>
+<span class="p">$</span> <span class="cursor"></span></pre>
+    </div>
+  </article>
+
+  <!-- Marj -->
+  <article class="case case-flip reveal">
+    <div class="case-body">
+      <div class="proj-meta mono"><span>Masaüstü uygulaması</span><span>Node.js</span><span>açık / koyu tema</span></div>
+      <h3 class="proj-title">Marj</h3>
+      <p>
+        YouTube, YouTube Music ve Spotify linklerinden ses veya video indiren mini araç. Tek pencere, tek alan:
+        linki yapıştır, çözümle, indir. Spotify listeleri YouTube’da eşleştirilip tek iş olarak kuyruğa alınır,
+        kapak görseli ve etiketler dosyaya gömülür.
+      </p>
+      <ul class="chips mono"><li>yt-dlp</li><li>ffmpeg</li><li>kuyruk</li><li>klavye erişimi</li></ul>
+      <div class="proj-links">
+        <a class="link-arrow" href="https://github.com/Parsozkn/Marj" target="_blank" rel="noopener noreferrer">Kaynak kod</a>
+      </div>
+    </div>
+    <div class="case-media shot">
+      <img src="assets/shots/marj.webp" alt="Marj indirme ekranı, YouTube videosu önizlemesi" width="1164" height="735" loading="lazy">
+    </div>
+  </article>
+
+  <!-- Dikte -->
+  <article class="case reveal">
+    <div class="case-body">
+      <div class="proj-meta mono"><span>Masaüstü uygulaması</span><span>Python + PyQt6</span><span>Wayland / macOS / Windows</span></div>
+      <h3 class="proj-title">Dikte</h3>
+      <p>
+        <kbd>Ctrl</kbd>+<kbd>Space</kbd>’e bas, konuş, tekrar bas. Ses varsayılan olarak cihazda yazıya dökülür,
+        bir model “ııı”ları ve yarım cümleleri temizler, sonuç aktif pencereye yapıştırılır.
+        KDE Plasma 6 / Wayland için yazıldı; standart kütüphane ve PyQt6 dışında bağımlılık yok.
+      </p>
+      <ul class="chips mono"><li>whisper.cpp</li><li>yerel öncelikli</li><li>PipeWire</li><li>ydotool</li></ul>
+      <div class="proj-links">
+        <a class="link-arrow" href="https://github.com/Parsozkn/dikte" target="_blank" rel="noopener noreferrer">Kaynak kod</a>
+      </div>
+    </div>
+    <div class="case-media shot shot-dark">
+      <img src="assets/shots/dikte.webp" alt="Dikte ana ekranı: Ready to speak, mikrofon düğmesi" width="900" height="813" loading="lazy">
+    </div>
+  </article>
+
+  <!-- Diğer -->
+  <div class="more">
+    <h3 class="more-title mono">Diğer depolar</h3>
+    <ul class="more-list">
+      <li class="reveal">
+        <a href="https://github.com/Parsozkn/StreamPulse" target="_blank" rel="noopener noreferrer">
+          <span class="m-name">StreamPulse</span>
+          <span class="m-desc">Android TV / mobil medya oynatıcı ve web akış yakalayıcı. HLS, DASH, MP4; sanal fare ile kumanda desteği.</span>
+          <span class="m-stack mono">Kotlin · Compose · Media3</span>
+          <span class="m-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="reveal">
+        <a href="https://github.com/Parsozkn/wayhoe" target="_blank" rel="noopener noreferrer">
+          <span class="m-name">Wayhoe</span>
+          <span class="m-desc">Smithay üzerinde Wayland compositor deneyi: GLSL cam paneller, dock, Mission Control, PAM kilit ekranı.</span>
+          <span class="m-stack mono">Rust · Smithay · DRM/KMS</span>
+          <span class="m-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="reveal">
+        <a href="https://github.com/Ankora-Linux/Ankora-Linux-Terminal" target="_blank" rel="noopener noreferrer">
+          <span class="m-name">Ankora Terminal</span>
+          <span class="m-desc">Ankora Linux’a özel terminal emülatörü.</span>
+          <span class="m-stack mono">Ankora-Linux org</span>
+          <span class="m-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+      <li class="reveal">
+        <a href="https://github.com/Parsozkn?tab=repositories" target="_blank" rel="noopener noreferrer">
+          <span class="m-name">Tüm depolar</span>
+          <span class="m-desc">Deneyler, fork’lar ve yarım kalanlar dahil hepsi GitHub’da.</span>
+          <span class="m-stack mono">github.com/Parsozkn</span>
+          <span class="m-arrow" aria-hidden="true">↗</span>
+        </a>
+      </li>
+    </ul>
   </div>
 </section>
 
-<!-- GITHUB CANLI -->
-<section class="bolum" id="github">
-  <p class="kicker">05 — GitHub</p>
-  <h2>Canlı profil</h2>
-  <p class="soluk" id="ghDurum">Yükleniyor…</p>
-  <div class="gh-kartlar">
-    <div class="gh-ozet">
-      <div><small>Depo</small><strong id="ghRepo">—</strong></div>
-      <div><small>Yıldız</small><strong id="ghYildiz">—</strong></div>
-      <div><small>Takipçi</small><strong id="ghTakipci">—</strong></div>
-      <a class="btn birincil" href="https://github.com/Parsozkn/" target="_blank" rel="noopener noreferrer">Profili aç ↗</a>
+<!-- ============ YÖNTEM ============ -->
+<section class="section wrap" id="yontem">
+  <header class="sec-head">
+    <p class="sec-no mono">04</p>
+    <h2>Nasıl çalışıyorum</h2>
+  </header>
+  <div class="method">
+    <ol class="principles">
+      <li class="reveal"><span class="mono">i.</span><div><h3>Önce yerel</h3><p>Model, veri ve araç mümkünse kullanıcının makinesinde çalışır. Bulut bir seçenektir, zorunluluk değil.</p></div></li>
+      <li class="reveal"><span class="mono">ii.</span><div><h3>En az yetki</h3><p>Her ajan ve her servis sadece ihtiyacı olana dokunur. Yetki genişletmek açık bir onay ister.</p></div></li>
+      <li class="reveal"><span class="mono">iii.</span><div><h3>Tekrar üretilebilirlik</h3><p>Aynı kaynaktan aynı ISO çıkmalı. Elle yapılan adım, belgelenmemiş adımdır.</p></div></li>
+      <li class="reveal"><span class="mono">iv.</span><div><h3>Eski donanıma saygı</h3><p>4 GB RAM’li bir okul bilgisayarında akıcı değilse, henüz bitmemiştir.</p></div></li>
+    </ol>
+    <div class="stack reveal" aria-label="Araç kutusu">
+      <div><h4 class="mono">sistem</h4><p>Devuan, Arch, Debian paketleme, debootstrap, SysVinit, systemd, GRUB, Plymouth, ZRAM</p></div>
+      <div><h4 class="mono">güvenlik</h4><p>SBOM, CVE tarama, paket imzalama, NSS / sertifika yönetimi, sertleştirme, beyaz liste</p></div>
+      <div><h4 class="mono">orkestrasyon</h4><p>GitHub Actions, Docker, ISO derleme hatları, sürüm kanalları, kuyruk tabanlı işler</p></div>
+      <div><h4 class="mono">ajanlar</h4><p>Ollama, yerel LLM’ler, araç çağırma, planlayıcı / uygulayıcı / denetçi rolleri, insan onayı</p></div>
+      <div><h4 class="mono">diller</h4><p>Rust, Python, Bash, Kotlin, JavaScript</p></div>
+      <div><h4 class="mono">donanım</h4><p>ESP32, Arduino, eski PC’leri canlandırma, etkileşimli tahta sürücüleri</p></div>
     </div>
-    <div class="gh-diller">
-      <small>Dil dağılımı</small>
-      <ul id="ghDiller" aria-label="Dil dağılımı"><li class="soluk">Yükleniyor…</li></ul>
-    </div>
-    <ul class="gh-depolar" id="ghDepolar" aria-label="Son depolar"></ul>
   </div>
 </section>
 
-<!-- İLETİŞİM -->
-<section class="bolum" id="iletisim">
-  <p class="kicker">06 — İletişim</p>
-  <h2>Ulaş</h2>
-  <div class="iletisim-kartlari">
-    <a class="iletisim-kart" href="https://github.com/Parsozkn/" target="_blank" rel="noopener noreferrer">
-      <span><strong>GitHub</strong><span class="adres">github.com/Parsozkn</span></span>
-      <span class="ok" aria-hidden="true">→</span>
-    </a>
-    <a class="iletisim-kart" href="mailto:ankoralinux@proton.me">
-      <span><strong>E-posta</strong><span class="adres">ankoralinux@proton.me</span></span>
-      <span class="ok" aria-hidden="true">→</span>
-    </a>
+<!-- ============ İLETİŞİM ============ -->
+<section class="section wrap contact" id="iletisim">
+  <header class="sec-head">
+    <p class="sec-no mono">05</p>
+    <h2>İletişim</h2>
+  </header>
+  <p class="contact-lede reveal">Bir dağıtım, bir teslimat hattı ya da bir ajan ekibi üzerine konuşmak istersen yaz.</p>
+  <div class="contact-mail reveal">
+    <a class="mail" href="mailto:ankoralinux@proton.me">ankoralinux@proton.me</a>
+    <button class="btn btn-line btn-sm" id="kopyala" type="button">Kopyala</button>
   </div>
+  <ul class="socials mono reveal">
+    <li><a href="https://github.com/Parsozkn" target="_blank" rel="noopener noreferrer">GitHub <span>/Parsozkn</span></a></li>
+    <li><a href="https://github.com/Ankora-Linux" target="_blank" rel="noopener noreferrer">Ankora Linux <span>/org</span></a></li>
+    <li><a href="https://x.com/ankoralinux" target="_blank" rel="noopener noreferrer">X <span>@ankoralinux</span></a></li>
+    <li><a href="https://www.youtube.com/@AnkoraLinux" target="_blank" rel="noopener noreferrer">YouTube <span>@AnkoraLinux</span></a></li>
+    <li><a href="https://www.instagram.com/ankoralinux/" target="_blank" rel="noopener noreferrer">Instagram <span>@ankoralinux</span></a></li>
+  </ul>
 </section>
+
 </main>
 
-<footer class="footer">
-  <p><strong>Pars</strong> <span class="soluk" id="yil">2026</span></p>
-  <nav aria-label="Alt menü">
-    <a href="https://github.com/Parsozkn/" target="_blank" rel="noopener noreferrer">GitHub</a>
-    <a href="mailto:ankoralinux@proton.me">E-posta</a>
-    <a href="#top">Yukarı ↑</a>
-  </nav>
+<footer class="foot wrap mono">
+  <span>© <span id="yil">2026</span> Pars</span>
+  <span class="dim">Framework yok, izleyici yok, harici istek yok.</span>
+  <a href="#top">Başa dön ↑</a>
 </footer>
-<p class="toast" id="toast" role="status" aria-live="polite" hidden></p>
 
-<button class="yukari" id="yukari" type="button" aria-label="Yukarı çık" hidden>↑</button>
-
-<!-- KOMUT PALETİ -->
-<div class="palet" id="palet" hidden role="dialog" aria-modal="true" aria-label="Hızlı menü">
-  <div class="palet-kutu">
-    <input id="paletInput" type="text" maxlength="60" placeholder="Git: alanlar, işler, github… veya e-posta kopyala" aria-label="Hızlı menüde ara" autocomplete="off" spellcheck="false">
-    <ul id="paletListe" role="listbox" aria-label="Seçenekler"></ul>
-    <p class="palet-ipucu">↑↓ seç • Enter git • Esc kapat</p>
-  </div>
-</div>
-
-<!-- PROJE PENCERESİ -->
-<div class="pencere" id="pencere" hidden role="dialog" aria-modal="true" aria-labelledby="pencereBaslik">
-  <div class="pencere-kutu">
-    <button class="kapat" id="pencereKapat" type="button" aria-label="Kapat">✕</button>
-    <p class="kicker" id="pencereEtiket"></p>
-    <h3 id="pencereBaslik"></h3>
-    <div id="pencereIcerik"></div>
-  </div>
-</div>
+<p class="toast mono" id="toast" role="status" aria-live="polite"></p>
 
 <script src="js/main.js" defer></script>
 </body>
