@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+);
+---
+<Base
+  title="Blog — Pars"
+  description="Linux, DevSecOps ve çok ajanlı sistemler üzerine teknik notlar."
+  canonical="https://parsozkn.github.io/blog/"
+  active="blog"
+>
+  <section class="wrap post">
+    <p class="kicker">Blog</p>
+    <h1>Notlar</h1>
+    <p class="about-p" style="margin-top:12px;margin-bottom:32px;">
+      Markdown ile yazılan, statik olarak derlenen teknik yazılar.
+    </p>
+    <ul class="blog-list">
+      {posts.map((post) => (
+        <li>
+          <a href={`/blog/${post.id}/`}>
+            <span class="b-date mono">{post.data.date}</span>
+            <span class="b-title">{post.data.title}</span>
+            <span class="b-tag mono">{post.data.tag}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>

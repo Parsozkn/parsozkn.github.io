@@ -1,0 +1,144 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+
+const posts = (await getCollection('blog')).sort(
+  (a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+);
+---
+<Base
+  title="Pars — Linux, DevSecOps, Multi-Agent Sistemler"
+  description="Pars: Ankora Linux. DevSecOps, çok ajanlı sistemler (MAS), orkestrasyon ve işletim sistemleri üzerine çalışmalar."
+  canonical="https://parsozkn.github.io/"
+  active="home"
+>
+  <section class="hero wrap" id="top">
+    <h1>Merhaba, ben<br><span class="hl"><span>Pars.</span></span></h1>
+    <p class="hero-bio">
+      DevSecOps, çok ajanlı sistemler (MAS), orkestrasyon ve Linux üzerine çalışıyorum.
+      Şu sıralar <a href="https://github.com/Ankora-Linux/Ankora" target="_blank" rel="noopener noreferrer">Ankora Linux</a>'u geliştiriyorum.
+    </p>
+    <div class="hero-links">
+      <a class="btn btn-blue" href="#isler">Projeler</a>
+      <a class="btn" href="/blog/">Blog</a>
+      <a class="btn" href="mailto:linuxankora@gmail.com">linuxankora@gmail.com</a>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="hakkimda">
+    <p class="kicker">Hakkımda</p>
+    <p class="about-p">
+      İşletim sistemleri, Linux dağıtımları, düşük seviye sistem yapılandırması ve güvenli teslimat hatları üzerine çalışıyorum.
+      Ankora Linux'ta SysVinit tabanlı açılış, tekrar üretilebilir ISO derlemeleri ve yerel çalışan yapay zekâ araçları geliştiriyorum.
+    </p>
+    <p class="about-p">
+      Ajan tabanlı sistemlerde yetki sınırı, beyaz liste denetimi ve insan onayı gibi konuları önceliklendiriyorum.
+    </p>
+  </section>
+
+  <section class="sec wrap" id="odak">
+    <p class="kicker">Odak Alanları</p>
+    <ul class="tags">
+      <li>DevSecOps</li>
+      <li>Multi-Agent Systems (MAS)</li>
+      <li>Orkestrasyon</li>
+      <li>İşletim Sistemleri</li>
+      <li>Linux</li>
+      <li>Devuan / Arch</li>
+      <li>Rust / Python / Bash</li>
+    </ul>
+  </section>
+
+  <section class="sec wrap" id="isler">
+    <p class="kicker">Projeler</p>
+    <div class="proj-grid">
+      <article class="proj-card">
+        <div class="proj-top">
+          <h3>Ankora Linux &amp; Ayaz DE</h3>
+          <span class="proj-meta mono">v5.0.7 · Devuan 6 Excalibur · Tauri 2.0 + Rust</span>
+        </div>
+        <p>
+          SysVinit ile açılan Türkçe Linux dağıtımı. Ayaz DE masaüstü ortamı Rust + WebKitGTK 4.1 üzerine kurulu;
+          561 paketlik mağaza, ~750 MB boşta RAM, 4 GB altı sistemler için otomatik ZRAM ve içeriden güncelleme kanalı içerir.
+        </p>
+        <div class="proj-shot">
+          <img src="/assets/shots/ankora-desktop.webp" alt="Ankora Linux masaüstü" width="1376" height="768" loading="lazy">
+        </div>
+        <div class="proj-foot">
+          <a href="https://github.com/Ankora-Linux/Ankora" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://ankora-linux.github.io/" target="_blank" rel="noopener noreferrer">Web sitesi ↗</a>
+          <a href="https://github.com/Ankora-Linux/Ankora/releases" target="_blank" rel="noopener noreferrer">Sürümler ↗</a>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-top">
+          <h3>Ankora AI Arch</h3>
+          <span class="proj-meta mono">v2.0 · Arch Linux · Çevrimdışı Asistan</span>
+        </div>
+        <p>
+          Arch Linux tabanı üzerine Ankora çekirdek ayarları ve tamamen çevrimdışı çalışan terminal asistanı (<code>yardimci</code>).
+        </p>
+        <div class="proj-foot">
+          <a href="https://github.com/Parsozkn/Ankora-Linux-Ai-Arch" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-top">
+          <h3>Marj</h3>
+          <span class="proj-meta mono">Node.js · yt-dlp · ffmpeg</span>
+        </div>
+        <p>
+          YouTube, YouTube Music ve Spotify bağlantılarından ses veya video indiren, kuyruk ve kapak gömme destekli masaüstü aracı.
+        </p>
+        <div class="proj-shot">
+          <img src="/assets/shots/marj.webp" alt="Marj indirme ekranı" width="1164" height="735" loading="lazy">
+        </div>
+        <div class="proj-foot">
+          <a href="https://github.com/Parsozkn/Marj" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="proj-card">
+        <div class="proj-top">
+          <h3>Ankora Terminal</h3>
+          <span class="proj-meta mono">Ankora-Linux org</span>
+        </div>
+        <p>Ankora Linux'a özel geliştirilen terminal emülatörü.</p>
+        <div class="proj-foot">
+          <a href="https://github.com/Ankora-Linux/Ankora-Linux-Terminal" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec wrap" id="blog">
+    <p class="kicker">Son Yazılar</p>
+    <ul class="blog-list">
+      {posts.slice(0, 5).map((post) => (
+        <li>
+          <a href={`/blog/${post.id}/`}>
+            <span class="b-date mono">{post.data.date}</span>
+            <span class="b-title">{post.data.title}</span>
+            <span class="b-tag mono">{post.data.tag}</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="sec wrap" id="iletisim">
+    <p class="kicker">İletişim</p>
+    <div class="contact-row">
+      <a class="btn btn-blue" href="mailto:linuxankora@gmail.com">linuxankora@gmail.com</a>
+      <button class="btn" id="kopyala" type="button">Adresi kopyala</button>
+    </div>
+    <div class="socials">
+      <a href="https://github.com/Parsozkn" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/Ankora-Linux" target="_blank" rel="noopener noreferrer">Ankora-Linux</a>
+      <a href="https://x.com/ankoralinux" target="_blank" rel="noopener noreferrer">X</a>
+      <a href="https://www.youtube.com/@AnkoraLinux" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </div>
+  </section>
+</Base>
