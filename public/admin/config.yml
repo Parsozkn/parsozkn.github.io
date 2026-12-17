@@ -1,0 +1,21 @@
+backend:
+  name: github
+  repo: Parsozkn/parsozkn.github.io
+  branch: main
+
+media_folder: "public/assets/shots"
+public_folder: "/assets/shots"
+
+collections:
+  - name: "blog"
+    label: "Blog Yazıları"
+    folder: "src/content/blog"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Başlık", name: "title", widget: "string" }
+      - { label: "Özet (SEO)", name: "description", widget: "text" }
+      - { label: "Tarih", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+      - { label: "Etiket", name: "tag", widget: "string", default: "Linux" }
+      - { label: "Okuma Süresi", name: "readTime", widget: "string", default: "2 dk" }
+      - { label: "İçerik", name: "body", widget: "markdown" }
