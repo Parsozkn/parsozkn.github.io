@@ -40,7 +40,13 @@ const posts = (await getCollection('blog')).sort(
   })} />
 
   <section class="hero wrap" id="top">
-    <span class="hero-kicker">Ankora Linux · Türkiye</span>
+    <div class="hero-top">
+      <picture class="hero-pp">
+        <source srcset="/assets/pp-512.webp" type="image/webp">
+        <img src="/assets/pp-512.jpg" alt="Pars" width="96" height="96" loading="eager">
+      </picture>
+      <span class="hero-kicker">Ankora Linux · Türkiye</span>
+    </div>
     <h1>Pars — <span class="accent">Linux</span>, DevSecOps ve çok ajanlı sistemler.</h1>
     <p class="hero-bio">
       İşletim sistemleri, güvenli teslimat hatları ve birbirine iş devreden çok ajanlı (MAS) orkestrasyonlar üzerine çalışıyorum.

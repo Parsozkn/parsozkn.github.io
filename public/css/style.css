@@ -97,19 +97,29 @@ code { font: 500 .88em var(--mono); padding: .12em .38em; border-radius: 5px; ba
 /* ---------- Hero (Sade, Modern) ---------- */
 .hero {
   position: relative;
-  padding-block: clamp(72px, 13vh, 136px) clamp(56px, 9vh, 96px);
+  display: block;
+  padding-block: clamp(68px, 12vh, 128px) clamp(52px, 8vh, 88px);
 }
 .hero::before {
   content: ""; position: absolute; top: -60px; left: 50%; transform: translateX(-50%);
   width: min(820px, 100%); height: 380px; pointer-events: none; z-index: -1;
   background: radial-gradient(ellipse at center, rgba(37, 99, 235, .18), transparent 68%);
 }
+.hero-top {
+  display: flex; align-items: center; gap: 16px; margin-bottom: 28px;
+}
+.hero-pp {
+  display: block; width: 72px; height: 72px; border-radius: 20px; overflow: hidden;
+  border: 1px solid rgba(59, 130, 246, .45);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, .12), 0 12px 30px -10px rgba(0, 0, 0, .7);
+  flex-shrink: 0;
+}
+.hero-pp img { width: 100%; height: 100%; object-fit: cover; }
 .hero-kicker {
   display: inline-flex; align-items: center; gap: 8px;
   font: 500 12px var(--mono); color: var(--blue-2);
   padding: 5px 11px; border-radius: 999px;
   background: rgba(37, 99, 235, .08); border: 1px solid rgba(59, 130, 246, .22);
-  margin-bottom: 24px;
 }
 .hero h1 {
   font-size: clamp(2.7rem, 6vw, 4.5rem);
