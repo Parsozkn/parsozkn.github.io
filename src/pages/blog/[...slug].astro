@@ -19,6 +19,16 @@ const { Content } = await render(post);
   canonical={`https://parsozkn.github.io/blog/${post.id}/`}
   active="blog"
 >
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": post.data.title,
+    "description": post.data.description,
+    "datePublished": post.data.date,
+    "inLanguage": "tr-TR",
+    "url": `https://parsozkn.github.io/blog/${post.id}/`,
+    "author": { "@type": "Person", "name": "Pars", "url": "https://parsozkn.github.io/" }
+  })} />
   <article class="wrap post">
     <a class="back mono" href="/blog/">← Tüm yazılar</a>
     <header>

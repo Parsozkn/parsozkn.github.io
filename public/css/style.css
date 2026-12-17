@@ -94,34 +94,56 @@ code { font: 500 .88em var(--mono); padding: .12em .38em; border-radius: 5px; ba
 .menu-btn { display: none; gap: 5px; align-content: center; }
 .menu-btn span { display: block; width: 15px; height: 1.5px; background: currentColor; }
 
-/* ---------- Hero ---------- */
-.hero { padding-block: clamp(64px, 12vh, 130px) clamp(48px, 8vh, 88px); }
+/* ---------- Hero (Asimetrik, Modern) ---------- */
+.hero {
+  position: relative;
+  display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(28px, 5vw, 56px); align-items: center;
+  padding-block: clamp(56px, 10vh, 112px) clamp(48px, 8vh, 84px);
+}
+.hero::before {
+  content: ""; position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
+  width: min(760px, 100%); height: 340px; pointer-events: none; z-index: -1;
+  background: radial-gradient(ellipse at center, rgba(37, 99, 235, .16), transparent 70%);
+}
+.hero-kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 500 12px var(--mono); color: var(--blue-2);
+  padding: 5px 10px; border-radius: 999px;
+  background: rgba(37, 99, 235, .08); border: 1px solid rgba(59, 130, 246, .22);
+  margin-bottom: 20px;
+}
 .hero h1 {
-  font-size: clamp(2.8rem, 6.4vw, 4.6rem);
+  font-size: clamp(2.4rem, 5.2vw, 3.9rem);
   font-weight: 600;
-  line-height: 1.05;
-  letter-spacing: -0.045em;
+  line-height: 1.06;
+  letter-spacing: -0.04em;
 }
-.hero .hl {
-  display: inline-block;
-  margin-top: 6px;
-  padding: 2px 16px 4px;
-  background: linear-gradient(135deg, var(--blue-hi), var(--blue));
-  color: #ffffff;
-  transform: skewX(-10deg);
-  border-radius: 4px;
-}
-.hero .hl span { display: inline-block; transform: skewX(10deg); }
+.hero h1 .accent { color: var(--blue-2); }
 .hero-bio {
-  margin-top: 28px;
-  max-width: 38em;
-  font-size: 17px;
+  margin-top: 20px;
+  max-width: 36em;
+  font-size: 16.5px;
   color: var(--ink-2);
   line-height: 1.65;
 }
 .hero-bio a { color: var(--ink); text-decoration: underline; text-decoration-color: var(--blue-2); text-underline-offset: 4px; }
 .hero-bio a:hover { color: var(--blue-2); }
-.hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.hero-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.hero-panel {
+  padding: 20px; border-radius: 14px;
+  background: linear-gradient(180deg, var(--bg-2), var(--bg));
+  border: 1px solid var(--line-2);
+}
+.hero-panel-head {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--line);
+  font: 500 12px var(--mono); color: var(--ink-3);
+}
+.hero-panel-head span:last-child { color: var(--blue-2); }
+.hero-kv { display: grid; gap: 10px; font-size: 13.5px; }
+.hero-kv div { display: flex; justify-content: space-between; gap: 12px; }
+.hero-kv dt { color: var(--ink-3); font-family: var(--mono); font-size: 12px; }
+.hero-kv dd { margin: 0; color: var(--ink); text-align: right; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px;
   border-radius: 8px; font-size: 14px; font-weight: 500; cursor: pointer;
@@ -131,6 +153,9 @@ code { font: 500 .88em var(--mono); padding: .12em .38em; border-radius: 5px; ba
 .btn:hover { border-color: var(--blue-2); }
 .btn-blue { background: var(--blue); border-color: var(--blue); color: #fff; }
 .btn-blue:hover { background: var(--blue-2); border-color: var(--blue-2); }
+@media (max-width: 780px) {
+  .hero { grid-template-columns: 1fr; }
+}
 
 /* ---------- Bölümler ---------- */
 .sec { padding-block: clamp(44px, 6vw, 72px); border-top: 1px solid var(--line); }
